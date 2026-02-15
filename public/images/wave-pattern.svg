@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(74, 144, 226, 0.1);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(100, 200, 240, 0.05);stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <path d="M 0,30 Q 50,10 100,30 T 200,30 T 300,30 T 400,30 L 400,100 L 0,100 Z" fill="url(#waveGradient)" stroke="rgba(74, 144, 226, 0.15)" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M -50,50 Q 0,35 50,50 T 150,50 T 250,50 T 350,50 T 450,50" fill="none" stroke="rgba(100, 200, 240, 0.1)" stroke-width="1" stroke-linecap="round" opacity="0.6"/>
+</svg>
